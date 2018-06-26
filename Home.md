@@ -3,6 +3,7 @@
 
 ### Apa saja yang diperlukan untuk menggunakan 
 ## React Native?
+
 1. Install React Native CLI
    * _npm install -g react-native-cli_
 2. Install 
@@ -19,4 +20,11 @@
 
 Ketika ada [masalah](https://facebook.github.io/react-native/docs/troubleshooting#content) pada saat menginstall
 
+## Quick Start
+1. Install create-react-native-app 
+  * _npm install -g create-react-native-app_
+2. Jalankan project AwesomeProject
+  * create-react-native-app AwesomeProject
+  * cd AwesomeProject
+  * npm start
 * https://facebook.github.io/react-native/docs/getting-started.html
