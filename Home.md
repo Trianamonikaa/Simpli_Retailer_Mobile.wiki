@@ -16,4 +16,7 @@
 5. Jalankan Program yang telah dibuat
    * _cd AwesomeProject_
    * _react-native run-android_
+
+Ketika ada [masalah](https://facebook.github.io/react-native/docs/troubleshooting#content) pada saat menginstall
+
 * https://facebook.github.io/react-native/docs/getting-started.html
