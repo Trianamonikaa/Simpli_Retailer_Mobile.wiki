@@ -4,7 +4,7 @@
 ### Apa saja yang diperlukan untuk menggunakan 
 ## React Native?
 1. Install React Native CLI
-   npm install -g react-native-cli
+   * npm install -g react-native-cli
 2. Install 
    [Android Studio](https://developer.android.com/studio/install)
    Pastikan SDK nya sudah terdownload
