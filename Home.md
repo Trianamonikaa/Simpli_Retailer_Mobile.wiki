@@ -10,7 +10,7 @@
    Pastikan SDK nya sudah terdownload
 3. Buat aplikasi baru 
    * _react-native init ProjectPertama_
-   ket. ProjectPertama adalah nama project yang akan anda buat
+   * ket. ProjectPertama adalah nama project yang akan anda buat
 4. Persiapkan Fitur Android yang sudah di download sebelumnya
    (disini kita menggunakan emulator dari Android Studio)
 * https://facebook.github.io/react-native/docs/getting-started.html
