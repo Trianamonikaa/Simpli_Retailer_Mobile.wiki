@@ -13,4 +13,7 @@
    * ket. ProjectPertama adalah nama project yang akan anda buat
 4. Persiapkan Fitur Android yang sudah di download sebelumnya
    (disini kita menggunakan emulator dari Android Studio)
+5. Jalankan Program yang telah dibuat
+   * _cd AwesomeProject_
+   * _react-native run-android_
 * https://facebook.github.io/react-native/docs/getting-started.html
