@@ -1,6 +1,6 @@
 # Welcome to the Simpli_Retailer_Mobile 
 # training react native 
-
+* https://facebook.github.io/react-native/docs/getting-started.html
 ### Apa saja yang diperlukan untuk menggunakan 
 ## React Native?
 
@@ -27,4 +27,3 @@ Ketika ada [masalah](https://facebook.github.io/react-native/docs/troubleshootin
   * create-react-native-app AwesomeProject
   * cd AwesomeProject
   * npm start
-* https://facebook.github.io/react-native/docs/getting-started.html
