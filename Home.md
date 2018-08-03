@@ -6,12 +6,12 @@
 3. npm install
 4. react-native run-android
 
-## Apa saja yang bisa dilakukan di Aplikasi ini?
-1. Pada halaman awal, berisi list product belanjaan
-2. Pada tombol Search yang ada pada bagian kanan atas akan membawa ke halaman yang berisi list product apa saja yang ada 
-pada toko
-3. Ketika kita memilih salah satu product, maka product tersebut akan masuk ke daftar belanja
-4. Pada bagian bawah halaman keranjang, terdapat tombol bayar dengan tentang total harga yang harus dibayarkan
+## This project have some ability
+1. You can choose which one product do you like to add to your basket
+2. this project will calculate the price automatically and you can see the price underneath the screen
+3. you can fill in the form that the customer choose how they want to pay the order
+4. after the transaction have been finished, you can choose "Bayar" button to finish the transaction
+
 
 ### Problems?
 1. It's hard to make a react-native-camera
