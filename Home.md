@@ -29,7 +29,7 @@ from there you can see 'Search' icon for search the product, and there's a menu 
 3. Don't forget to put semicolon(;) after you finish your code so you can know what row that have a problem when you run you project
 
 ### How to solve the problems?
-1. delete your node.modules
+1. delete your node_modules
 2. clean your cache : "npm cache clean"
 3. npm install
 4. run your project : "react-native run-android"
@@ -37,6 +37,6 @@ from there you can see 'Search' icon for search the product, and there's a menu 
 5. Don't be panic
 6. Read line of code one by one , maybe there's a reason why you cannot run your app
 
-There some way to solve the problems, but when it cannot help, just pray and you can ask to people who knows about react native.
+There some way to solve the problems, but when it cannot help, you can ask people who knows about react native and search in stackoverflow.
 
 Tengkyu
