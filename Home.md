@@ -37,4 +37,6 @@ from there you can see 'Search' icon for search the product, and there's a menu 
 5. Don't be panic
 6. Read line of code one by one , maybe there's a reason why you cannot run your app
 
-There some way to solve the problems, but sometimes it cannot help 
+There some way to solve the problems, but when it cannot help, just pray and you can ask to people who knows about react native.
+
+Tengkyu
