@@ -16,7 +16,7 @@
 ### Problems?
 1. It's hard to make a react-native-camera
 2. when you install a new package,sometimes it makes your project have some troubles
-3. Don't forget to put ";" after you finish your code so you can know what row that have a problem when you run you project
+3. Don't forget to put semicolon(;) after you finish your code so you can know what row that have a problem when you run you project
 
 ### How to solve the problems?
 1. delete your node.modules
