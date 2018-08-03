@@ -23,4 +23,5 @@
 2. clean your cache : "npm cache clean"
 3. npm install
 4. run your project : "react-native run-android"
+
 There some way to solve the problems, but sometimes it cannot help 
