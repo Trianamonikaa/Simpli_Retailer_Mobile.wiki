@@ -16,3 +16,10 @@ pada toko
 ### Problems?
 1. It's hard to make a react-native-camera
 2. when you install a new package,sometimes it makes your project have some troubles
+
+### How to solve the problems?
+1. delete your node.modules
+2. clean your cache : "npm cache clean"
+3. npm install
+4. run your project : "react-native run-android"
+There some way to solve the problems, but sometimes it cannot help 
