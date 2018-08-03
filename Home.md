@@ -1,5 +1,10 @@
 # Selamat datang di Simpli Retailer Mobile 
 
+## How to install this App?
+1. react-native init Simpli_Retailer_Mobile
+2. cd .\Frontend\
+3. npm install
+4. react-native run-android
 
 ## Apa saja yang bisa dilakukan di Aplikasi ini?
 1. Pada halaman awal, berisi list product belanjaan
@@ -8,3 +13,6 @@ pada toko
 3. Ketika kita memilih salah satu product, maka product tersebut akan masuk ke daftar belanja
 4. Pada bagian bawah halaman keranjang, terdapat tombol bayar dengan tentang total harga yang harus dibayarkan
 
+### Problems?
+1. It's hard to make a react-native-camera
+2. when you install a new package,sometimes it makes your project have some troubles
