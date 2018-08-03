@@ -24,4 +24,7 @@
 3. npm install
 4. run your project : "react-native run-android"
 
+5. Don't be panic
+6. Read line of code one by one , maybe there's a reason why you cannot run your app
+
 There some way to solve the problems, but sometimes it cannot help 
