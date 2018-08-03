@@ -12,6 +12,13 @@
 3. you can fill in the form that the customer choose how they want to pay the order
 4. after the transaction have been finished, you can choose "Bayar" button to finish the transaction
 
+## How to use this app?
+1. For the first you install this app, the first page that you'll see is a 'Keranjang'page
+from there you can see 'Search' icon for search the product, and there's a menu icon so you can choose what page do you want to go.
+* when you choose search icon, you will see there are so many product that you can add to the the order list by click the name of the product
+* when you choose menu icon, you will see some menu that will bring you to the page that you want to go to
+2. After you already put all of the product to your order list, you can see total of price underneath the screen, and when you choose that, you will go to the 'Halaman Bayar' page and you can see that there are some form that you can input how much money that needed to pay the order
+
 
 ### Problems?
 1. It's hard to make a react-native-camera
