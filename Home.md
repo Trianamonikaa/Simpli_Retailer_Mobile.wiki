@@ -17,7 +17,10 @@
 from there you can see 'Search' icon for search the product, and there's a menu icon so you can choose what page do you want to go.
 * when you choose search icon, you will see there are so many product that you can add to the the order list by click the name of the product
 * when you choose menu icon, you will see some menu that will bring you to the page that you want to go to
-2. After you already put all of the product to your order list, you can see total of price underneath the screen, and when you choose that, you will go to the 'Halaman Bayar' page and you can see that there are some form that you can input how much money that needed to pay the order
+2. After you already put all of the product to your order list, you can see total price underneath the screen, and when you choose that button, you will go to the 'Halaman Bayar' page and you can see that there are some form that you can input how much money that customer give you to pay the order.
+3. After all of the transaction have been finished, you can choose 'Bayar' Button. After that, your transaction have been created in your history.
+4. When you choose menu 'Produk', you will see list of product and when you choose one of them, you'll see detail of the product that you choose.
+5. When you choose menu 'Riwayat', you will see some history that ever created 
 
 
 ### Problems?
