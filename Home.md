@@ -1,6 +1,6 @@
-# Selamat datang di Simpli Retailer Mobile 
+# Welcome to Simpli Retailer Mobile 
 
-## How to install this App?
+## How to install this app?
 1. react-native init Simpli_Retailer_Mobile
 2. cd .\Frontend\
 3. npm install
@@ -24,11 +24,11 @@ from there you can see 'Search' icon for search the product, and there's a menu 
 
 
 ### Problems?
-1. It's hard to make a react-native-camera
+1. When i want to install react-native-camera, there are some error which one is 'Undefined is not an object(evaluating 'CameraManager.Aspect')'
 2. when you install a new package,sometimes it makes your project have some troubles
-3. Don't forget to put semicolon(;) after you finish your code so you can know what row that have a problem when you run you project
+3. Don't forget to put semicolon(;) after you finish your code so you can know which row that have a problem when you run your project
 
-### How to solve the problems?
+### When you get error like app-local-debug-apk
 1. delete your node_modules
 2. clean your cache : "npm cache clean"
 3. npm install
@@ -38,5 +38,11 @@ from there you can see 'Search' icon for search the product, and there's a menu 
 6. Read line of code one by one , maybe there's a reason why you cannot run your app
 
 There some way to solve the problems, but when it cannot help, you can ask people who knows about react native and search in stackoverflow.
+
+## There're some way to install some packages
+1. When you want to use search function, you can use this way 
+
+npm install react-native-search-filter 
+
 
 Tengkyu
